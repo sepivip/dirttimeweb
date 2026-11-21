@@ -1,8 +1,8 @@
 # DIRTTIME
 
-> Motorcycle and dirt bike maintenance tracking app for iOS
+> Dirt bike, side-by-side (SxS/UTV) and ATV maintenance tracking app for iOS
 
-DIRTTIME is a paid app for iPhone and iPad designed for motorcycle and dirt bike enthusiasts to track maintenance schedules, log riding hours and mileage, and receive service alerts.
+DIRTTIME is a paid app for iPhone and iPad designed for dirt bike, side-by-side (SxS/UTV) and ATV owners to track maintenance schedules, log riding hours and mileage, and receive service alerts.
 
 ## App Overview
 
@@ -28,7 +28,17 @@ DIRTTIME works with all motorcycle and dirt bike brands including:
 - **Stark** - Varg, Varg EX, Varg MX (electric)
 - **Other electric dirt bikes** - any make, with the Electric service list
 
-Also works with street motorcycles, adventure bikes, and ATVs/quads.
+Side-by-sides (SxS / UTV) and ATVs / quads have their own vehicle types and service lists:
+
+- **Polaris** - RZR, Ranger, General, Sportsman
+- **Can-Am** - Maverick, Commander, Defender, Outlander
+- **CFMoto** - ZFORCE, UFORCE, CFORCE
+- **Kawasaki** - Teryx, Teryx KRX, Mule
+- **Honda** - Talon, Pioneer, FourTrax, TRX
+- **Yamaha** - YXZ, Wolverine, RMAX, YFZ450R, Raptor, Grizzly
+- **Electric side-by-sides** - such as the Polaris Ranger XP Kinetic
+
+Also works with street motorcycles and adventure bikes.
 
 ## Key Features
 
@@ -45,6 +55,8 @@ Also works with street motorcycles, adventure bikes, and ATVs/quads.
 11. **Past Services & Hour Meter Fix** - Log services done earlier and correct the total hours in one step
 12. **Suspension Setups** - Clickers, sag, tyre pressure, jetting or power map, rider feel, and a race-day setup Siri can read out
 13. **Pre-Ride Checklist** - A custom checklist per bike before each ride
+14. **SxS & ATV Support** - Side-by-side (SxS/UTV) and ATV/quad vehicle types with their own service lists: drive belt, CVT clutches, front and rear gearcases, CV boots, ball joints and grease points; sport quads get a chain-drive list
+15. **Belt Counter** - Hours and distance on the current drive belt of a side-by-side or ATV, reset when a belt change is logged
 
 ## Use Cases
 
@@ -64,6 +76,7 @@ Also works with street motorcycles, adventure bikes, and ATVs/quads.
 - Trail and recreational riders
 - Off-road vehicle owners
 - Two-stroke, four-stroke and electric bike owners
+- Side-by-side (SxS/UTV) and ATV/quad owners
 
 ## Links
 

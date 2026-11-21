@@ -2,11 +2,12 @@ export const maintenanceLogPath = "/guides/dirt-bike-maintenance-log/";
 export const serviceCalculatorPath = "/tools/service-interval-calculator/";
 export const engineHoursGuidePath = "/guides/engine-hours-vs-mileage/";
 export const maintenanceChecklistPath = "/guides/dirt-bike-maintenance-checklist/";
+export const utvChecklistPath = "/guides/utv-sxs-maintenance-checklist/";
 
 export const pages = {
   "/": {
-    title: "Dirt Bike Maintenance Tracker for iPhone & iPad | DIRTTIME",
-    description: "Track dirt bike engine hours, rides, and service history, including electric bikes like the Stark Varg. Set maintenance reminders for every bike in your garage with DIRTTIME for iPhone and iPad.",
+    title: "Dirt Bike, UTV & ATV Maintenance Tracker for iPhone | DIRTTIME",
+    description: "Track engine hours, rides, and service history for dirt bikes, side-by-sides (SxS/UTV), and ATVs, including electric models. Set maintenance reminders and count hours on your drive belt with DIRTTIME for iPhone and iPad.",
   },
   "/support/": {
     title: "DIRTTIME Support | Maintenance, Ride Logs & Backups",
@@ -35,6 +36,10 @@ export const pages = {
   [engineHoursGuidePath]: {
     title: "Engine Hours vs. Mileage for Dirt Bike Maintenance | DIRTTIME",
     description: "Learn what engine hours and mileage measure, when to track each, and how to work out your dirt bike’s next service from its owner’s manual.",
+  },
+  [utvChecklistPath]: {
+    title: "UTV & SxS Maintenance Checklist and Service Intervals | DIRTTIME",
+    description: "A printable side-by-side maintenance checklist: what to check before each ride, and typical service intervals for oil, drive belt, clutches, gearcases, and grease points.",
   },
   [maintenanceChecklistPath]: {
     title: "Printable Dirt Bike Maintenance Checklist | DIRTTIME",
