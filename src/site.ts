@@ -6,7 +6,7 @@ export const maintenanceChecklistPath = "/guides/dirt-bike-maintenance-checklist
 export const pages = {
   "/": {
     title: "Dirt Bike Maintenance Tracker for iPhone & iPad | DIRTTIME",
-    description: "Track dirt bike engine hours, mileage, rides, and service history. Set maintenance reminders for every bike in your garage with DIRTTIME for iPhone and iPad.",
+    description: "Track dirt bike engine hours, rides, and service history, including electric bikes like the Stark Varg. Set maintenance reminders for every bike in your garage with DIRTTIME for iPhone and iPad.",
   },
   "/support/": {
     title: "DIRTTIME Support | Maintenance, Ride Logs & Backups",

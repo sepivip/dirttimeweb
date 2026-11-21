@@ -25,6 +25,8 @@ DIRTTIME works with all motorcycle and dirt bike brands including:
 - **Beta** - RR, X-Trainer series
 - **Sherco** - SE, SEF series
 - **TM Racing** - MX, EN series
+- **Stark** - Varg, Varg EX, Varg MX (electric)
+- **Other electric dirt bikes** - any make, with the Electric service list
 
 Also works with street motorcycles, adventure bikes, and ATVs/quads.
 
@@ -37,6 +39,12 @@ Also works with street motorcycles, adventure bikes, and ATVs/quads.
 5. **Maintenance History** - Complete history of all work performed on each bike
 6. **Terrain Multipliers** - Adjust wear based on riding conditions (sand, mud, hard pack)
 7. **iOS Widgets** - Quick view of maintenance status from home screen
+8. **Electric Bikes** - An Electric engine type with its own service list (battery and charge port, chain, brakes, coolant, bearings)
+9. **Service Costs & Parts** - Record cost and parts for each service, with yearly totals
+10. **Service History PDF** - Export a bike's full service history as a PDF, handy when selling
+11. **Past Services & Hour Meter Fix** - Log services done earlier and correct the total hours in one step
+12. **Suspension Setups** - Clickers, sag, tyre pressure, jetting or power map, rider feel, and a race-day setup Siri can read out
+13. **Pre-Ride Checklist** - A custom checklist per bike before each ride
 
 ## Use Cases
 
@@ -55,7 +63,7 @@ Also works with street motorcycles, adventure bikes, and ATVs/quads.
 - Enduro and cross-country racers
 - Trail and recreational riders
 - Off-road vehicle owners
-- Two-stroke and four-stroke engine owners
+- Two-stroke, four-stroke and electric bike owners
 
 ## Links
 
