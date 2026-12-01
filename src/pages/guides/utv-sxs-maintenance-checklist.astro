@@ -1,0 +1,108 @@
+---
+import SiteLayout from "../../layouts/SiteLayout.astro";
+import PrintResourceButton from "../../components/PrintResourceButton.astro";
+import { appStoreLink, engineHoursGuidePath, maintenanceLogPath, serviceCalculatorPath, utvChecklistPath } from "../../site";
+import "../../styles/resources.css";
+import "../../styles/resource-print.css";
+import "../../styles/checklist-print.css";
+
+const groups = [
+  {
+    id: "before-ride",
+    title: "Before Each Ride",
+    checks: [
+      { name: "Tires and lug nuts", detail: "Set tire pressure to the figure in your manual and check that every lug nut is tight." },
+      { name: "CV boots and axles", detail: "Look for torn boots, thrown grease, or play in the axles. A split boot lets in dirt that ruins the joint." },
+      { name: "Brakes and steering", detail: "Check pedal feel, fluid level, and that the steering turns freely without clunks." },
+      { name: "Fluids and leaks", detail: "Check engine oil, coolant, and fuel. Look under the machine for fresh drips." },
+      { name: "Air intake", detail: "Check the air filter and the clutch cover intake, especially before dusty or sandy rides." },
+      { name: "Seat belts, nets, and lights", detail: "Make sure belts latch, nets and doors close, and lights work." },
+    ],
+  },
+  {
+    id: "after-ride",
+    title: "After Each Ride",
+    checks: [
+      { name: "Clean it", detail: "Let it cool, then wash off mud, especially around the radiator, CV boots, and belt intake." },
+      { name: "Check for damage", detail: "Look over the suspension arms, skid plates, and boots for anything bent or torn." },
+      { name: "Note the readings", detail: "Write down the date, engine hours, and miles so you know when service is due." },
+    ],
+  },
+  {
+    id: "scheduled-service",
+    title: "Scheduled Service",
+    checks: [
+      { name: "Engine oil and filter", detail: "Typical: every 50 to 100 hours, 1,000 to 2,000 miles, or yearly, whichever comes first." },
+      { name: "Drive belt and clutches", detail: "Typical: inspect and clean every 50 to 100 hours. Replace the belt when it is glazed, cracked, or narrower than the manual allows." },
+      { name: "Front and rear gearcase fluid", detail: "Typical: every 50 to 200 hours or every one to two years." },
+      { name: "Air filter", detail: "Typical: inspect every 25 to 50 hours, far more often in dust and sand." },
+      { name: "Grease points, ball joints, and tie rods", detail: "Typical: grease every 25 hours and check the joints for play every 50 hours." },
+      { name: "Brakes, bearings, and battery", detail: "Typical: check pads and battery every 25 hours, wheel bearings every 50 hours, and replace brake fluid every two years." },
+      { name: "Spark plugs, valves, and coolant", detail: "Typical: plugs and valve clearance around 100 to 200 hours; coolant every few years." },
+    ],
+  },
+];
+---
+<SiteLayout route={utvChecklistPath}>
+  <section class="page-header resource-header">
+    <div class="container">
+      <h1>UTV &amp; SxS Maintenance Checklist</h1>
+      <p class="subtitle">What to check before you ride your side-by-side, and the typical service intervals for oil, belt, clutches, and gearcases.</p>
+    </div>
+  </section>
+
+  <section class="page-content resource-print-sheet checklist-sheet" aria-label="UTV and SxS maintenance checklist">
+    <div class="container resource-stack">
+      <section class="resource-card resource-screen-only" aria-labelledby="get-checklist-title">
+        <h2 id="get-checklist-title">Print a Copy for the Garage</h2>
+        <p>The one-page sheet has checkboxes, a space for the machine and date, and room for notes. Side-by-side schedules list hours, miles, and months: service is due at whichever comes first. Halve the intervals for mud, water, sand, or racing, as Polaris and Can-Am recommend.</p>
+        <div class="resource-actions">
+          <PrintResourceButton label="Print Checklist" primary />
+        </div>
+        <noscript><p>Use your browser’s Print command to print the checklist.</p></noscript>
+      </section>
+
+      <header class="resource-print-only print-sheet-header">
+        <p class="print-brand">DIRTTIME</p>
+        <h2>UTV &amp; SxS Maintenance Checklist</h2>
+        <p>Use your owner’s manual for procedures, specifications, and the intervals for your model.</p>
+        <dl class="print-bike-details">
+          <div><dt>Machine (make, model, year)</dt><dd></dd></div>
+          <div><dt>Date</dt><dd></dd></div>
+        </dl>
+      </header>
+
+      {groups.map(({ id, title, checks }) => (
+        <section class="resource-card checklist-group" aria-labelledby={id}>
+          <h2 id={id}>{title}</h2>
+          <ul class="resource-list checklist-items">
+            {checks.map(({ name, detail }) => <li><span><strong>{name}.</strong> {detail}</span></li>)}
+          </ul>
+        </section>
+      ))}
+
+      <section class="resource-card resource-screen-only" aria-labelledby="utv-intervals-title">
+        <h2 id="utv-intervals-title">Where the Typical Intervals Come From</h2>
+        <p>The ranges above span published schedules from three makers. Your manual wins for your model and year.</p>
+        <ul class="resource-list">
+          <li><strong>Polaris</strong> (generic schedule): oil and filter, belt, clutches, and gearcases every 50 hours or 1,000 miles; grease and battery every 25 hours.</li>
+          <li><strong>Can-Am Maverick X3</strong> (2025): oil, belt, and air filter every 100 hours or 2,000 miles; gearcases every 200 hours, 4,000 miles, or 24 months.</li>
+          <li><strong>CFMoto UFORCE 1000</strong>: oil and filter every 100 hours, 1,000 miles, or 12 months; gearcases every 50 hours, 500 miles, or 12 months.</li>
+        </ul>
+        <p class="resource-note">Drive belts usually last 1,000 to 2,000 miles. Carry a spare and keep track of how far the current one has gone.</p>
+      </section>
+
+      <section class="resource-card resource-screen-only" aria-labelledby="checklist-next-title">
+        <h2 id="checklist-next-title">Track It on Your iPhone</h2>
+        <p><a href={appStoreLink}>DIRTTIME</a> has a side-by-side service list with belt, clutches, gearcases, CV boots, and grease points built in, and a belt counter that shows the hours and miles on your current belt. ATVs get their own lists too.</p>
+        <p>Prefer paper? Use the <a href={maintenanceLogPath}>maintenance log</a> for completed work and the <a href={serviceCalculatorPath}>service interval calculator</a> for your next due reading. See <a href={engineHoursGuidePath}>engine hours vs. mileage</a> for help choosing the unit in your schedule.</p>
+      </section>
+
+      <section class="resource-print-only checklist-notes" aria-label="Notes for the next ride">
+        <h2>Notes for the Next Ride</h2>
+        {Array.from({ length: 6 }, () => <div class="checklist-notes-line" aria-hidden="true"></div>)}
+        <p class="print-source">dirttime.xyz{utvChecklistPath}</p>
+      </section>
+    </div>
+  </section>
+</SiteLayout>

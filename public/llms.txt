@@ -1,8 +1,8 @@
 # DIRTTIME
 
-> Motorcycle and dirt bike maintenance tracking app for iOS
+> Dirt bike, side-by-side (SxS/UTV) and ATV maintenance tracking app for iOS
 
-DIRTTIME is a paid app for iPhone and iPad designed for motorcycle and dirt bike enthusiasts to track maintenance schedules, log riding hours and mileage, and receive service alerts.
+DIRTTIME is a paid app for iPhone and iPad designed for dirt bike, side-by-side (SxS/UTV) and ATV owners to track maintenance schedules, log riding hours and mileage, and receive service alerts.
 
 ## App Overview
 
@@ -25,18 +25,39 @@ DIRTTIME works with all motorcycle and dirt bike brands including:
 - **Beta** - RR, X-Trainer series
 - **Sherco** - SE, SEF series
 - **TM Racing** - MX, EN series
+- **Stark** - Varg, Varg EX, Varg MX (electric)
+- **Other electric dirt bikes** - any make, with the Electric service list
 
-Also works with street motorcycles, adventure bikes, and ATVs/quads.
+Side-by-sides (SxS / UTV) and ATVs / quads have their own vehicle types and service lists:
+
+- **Polaris** - RZR, Ranger, General, Sportsman
+- **Can-Am** - Maverick, Commander, Defender, Outlander
+- **CFMoto** - ZFORCE, UFORCE, CFORCE
+- **Kawasaki** - Teryx, Teryx KRX, Mule
+- **Honda** - Talon, Pioneer, FourTrax, TRX
+- **Yamaha** - YXZ, Wolverine, RMAX, YFZ450R, Raptor, Grizzly
+- **Electric side-by-sides** - such as the Polaris Ranger XP Kinetic
+
+Also works with street motorcycles and adventure bikes.
 
 ## Key Features
 
 1. **Maintenance Tracking** - Log all maintenance activities including oil changes, filter replacements, chain adjustments, valve checks, and more
-2. **Hour & Mileage Logging** - Track engine hours and distance for accurate service intervals
+2. **Hour & Mileage Logging** - Track engine hours and distance, in miles or kilometers, for accurate service intervals
 3. **Service Alerts** - Get notified when maintenance is due based on hours, mileage, or time
 4. **Multiple Bikes** - Manage maintenance for multiple motorcycles in one app
 5. **Maintenance History** - Complete history of all work performed on each bike
 6. **Terrain Multipliers** - Adjust wear based on riding conditions (sand, mud, hard pack)
-7. **iOS Widgets** - Quick view of maintenance status from home screen
+7. **Widgets, Siri & Shortcuts** - Home and Lock Screen widgets, a Control Center button to log a ride, and Siri for what's due
+8. **Electric Bikes** - An Electric engine type with its own service list (battery and charge port, chain, brakes, coolant, bearings)
+9. **Service Costs & Parts** - Record cost and parts for each service, with yearly totals
+10. **Service History PDF** - Export a bike's full service history as a PDF, handy when selling
+11. **Past Services & Hour Meter Fix** - Log services done earlier and correct the total hours in one step
+12. **Suspension Setups** - Clickers, sag, tyre pressure, jetting or power map, rider feel, and a race-day setup Siri can read out
+13. **Pre-Ride Checklist** - A custom checklist per bike before each ride
+14. **SxS & ATV Support** - Side-by-side (SxS/UTV) and ATV/quad vehicle types with their own service lists: drive belt, CVT clutches, front and rear gearcases, CV boots, ball joints and grease points; sport quads get a chain-drive list
+15. **Belt Counter** - Hours and distance on the current drive belt of a side-by-side or ATV, reset when a belt change is logged
+16. **Season Summary** - A home screen with this week's riding, what's due next, season spend and a full-year ride calendar
 
 ## Use Cases
 
@@ -55,7 +76,8 @@ Also works with street motorcycles, adventure bikes, and ATVs/quads.
 - Enduro and cross-country racers
 - Trail and recreational riders
 - Off-road vehicle owners
-- Two-stroke and four-stroke engine owners
+- Two-stroke, four-stroke and electric bike owners
+- Side-by-side (SxS/UTV) and ATV/quad owners
 
 ## Links
 
