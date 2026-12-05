@@ -5,8 +5,9 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
 
-const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.join(ROOT, 'dist');
 const rel = f => path.relative(ROOT, f);
 const read = f => fs.readFileSync(f, 'utf8');
@@ -109,8 +110,13 @@ for (const file of pages) {
     if (!labelled && !wrapped) fail(at(m.index), `<${m[1]}> needs a <label> or aria-label`);
   }
   for (const m of strip(html).matchAll(/>[^<]*\.\.\.[^<]*</g)) fail(where, `"..." in text, use "…": ${m[0].slice(1, 60).trim()}`);
-  for (const m of html.matchAll(/<a\b[^>]*href="(\/[^"]*)"/g)) {
-    if (!resolves(m[1])) fail(at(m.index), `link to ${m[1]} has no built page`);
+  // Internal links, absolute (/x) or relative (x, ../x), resolved against this page's URL
+  const pageUrl = new URL('/' + path.relative(DIST, file).split(path.sep).join('/'), 'https://site.invalid');
+  for (const m of html.matchAll(/<a\b[^>]*href="([^"]*)"/g)) {
+    const href = m[1].replace(/&amp;/g, '&');
+    if (!href || href.startsWith('#') || /^[a-z][a-z0-9+.-]*:/i.test(href) || href.startsWith('//')) continue;
+    const target = new URL(href, pageUrl).pathname;
+    if (!resolves(target)) fail(at(m.index), `link to ${href} has no built page`);
   }
 }
 if (!/color-scheme\s*:\s*dark/.test(styles) && !pages.every(f => /name="color-scheme"[^>]*dark/.test(read(f)))) {
