@@ -171,7 +171,7 @@ body {
   font-weight: 500;
   padding: 8px 14px;
   border-radius: var(--radius-full);
-  transition: all 0.2s var(--ease-out);
+  transition: color 0.2s var(--ease-out), background-color 0.2s var(--ease-out);
 }
 
 .nav-center a:hover {
@@ -190,7 +190,7 @@ body {
   font-size: 0.875rem;
   font-weight: 600;
   border-radius: var(--radius-full);
-  transition: all 0.2s var(--ease-out);
+  transition: transform 0.2s var(--ease-out), box-shadow 0.2s var(--ease-out);
 }
 
 .nav-cta:hover {
@@ -223,7 +223,7 @@ body {
   height: 2px;
   background: var(--color-text);
   border-radius: 2px;
-  transition: all 0.3s var(--ease-out);
+  transition: transform 0.3s var(--ease-out);
 }
 
 .nav-toggle[aria-expanded="true"] span:first-child {
@@ -259,7 +259,7 @@ body {
   font-size: 1rem;
   padding: 14px 16px;
   border-radius: var(--radius-md);
-  transition: all 0.2s var(--ease-out);
+  transition: color 0.2s var(--ease-out), background-color 0.2s var(--ease-out);
 }
 
 .mobile-menu a:hover {
@@ -384,7 +384,7 @@ body {
   font-weight: 600;
   text-decoration: none;
   border-radius: var(--radius-md);
-  transition: all 0.25s var(--ease-out);
+  transition: transform 0.25s var(--ease-out), box-shadow 0.25s var(--ease-out), background-color 0.25s var(--ease-out), border-color 0.25s var(--ease-out);
   cursor: pointer;
   border: none;
 }
@@ -695,7 +695,7 @@ body {
   background: var(--color-bg-card);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-lg);
-  transition: all 0.3s var(--ease-out);
+  transition: transform 0.3s var(--ease-out), border-color 0.3s var(--ease-out), box-shadow 0.3s var(--ease-out);
 }
 
 .feature-card:hover {
